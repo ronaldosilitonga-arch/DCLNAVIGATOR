@@ -1709,7 +1709,16 @@ body {background:var(--dcl-paper)!important;}
 .editorial-story .story-entry-card:hover {filter:brightness(.97);}
 .editorial-story .story-inline-link,.editorial-story .story-arrow {color:var(--dcl-rust);}
 .editorial-story .story-chapter-visual {border-color:var(--dcl-border);}
-.company-directory .company-directory-hero,#facility-dialog .facility-desktop-bar {background:var(--dcl-forest-deep);}
+#facility-dialog .facility-desktop-bar {background:var(--dcl-forest-deep);}
+.company-directory .company-directory-hero {
+ background:var(--dcl-forest-deep);
+ color:var(--dcl-cream);
+ padding:clamp(20px,3.2vw,42px);
+ border-radius:10px;
+ border-inline-start:4px solid var(--dcl-orange);
+}
+.company-directory .company-directory-hero h1 {color:var(--dcl-cream);}
+.company-directory .company-directory-hero p {color:#e2ebdf;}
 .company-directory .company-tier>h2 {border-top-color:var(--dcl-border);color:var(--dcl-forest);}
 .company-directory .company-tile {border-color:var(--dcl-border);}
 .market-watch .watch-header {background:var(--dcl-plum);}
